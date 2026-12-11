@@ -10,7 +10,7 @@ def style_background_home():
          }
 
          .stApp div[data-testid="stColumn"]{
-            background-color:#E0E3FF !important;
+            background-color:blue !important;
             padding: 2.5rem !important;
             border-radius: 5rem !important;
          
@@ -29,7 +29,7 @@ def style_background_dashboard():
       <style>
 
          .stApp {
-            background: #5865F2 !important;
+            background: #E2E4FA !important;
          }
 
       </style>
