@@ -10,7 +10,7 @@ from src.components.dialog_auto_enroll import auto_enroll_dialog
 def main():
 
    st.set_page_config(
-      page_title="AI Based Attendance App",
+      page_title="Attenzo - AI Powered Attendance App",
       page_icon="http://i.ibb.co/YTYGn5qV/logo.png"
    )
 
